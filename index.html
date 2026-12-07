@@ -4,15 +4,16 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Arankesh Mahadevan</title>
-<meta name="description" content="Arankesh Mahadevan builds free, open-source software in his spare time: OpenSaberQ3, Linux hardware fixes, and self-hosted tools. Unpaid and non-commercial.">
+<meta name="description" content="Arankesh Mahadevan builds free, open-source software in his spare time: OpenSaberQ3, DuoLinux, OpenMobileGuac, Linux hardware fixes, and self-hosted tools. Unpaid and non-commercial.">
+<link rel="canonical" href="https://testyfishy.dev/">
 <meta name="color-scheme" content="light dark">
 <script>
   try { var t = localStorage.getItem("theme"); if (t === "light" || t === "dark") document.documentElement.dataset.theme = t; } catch (e) {}
 </script>
 <meta property="og:title" content="Arankesh Mahadevan">
 <meta property="og:description" content="I build free, open-source things for the devices I own.">
-<meta property="og:image" content="https://testyfishy.github.io/assets/og.jpg">
-<meta property="og:url" content="https://testyfishy.github.io/">
+<meta property="og:image" content="https://testyfishy.dev/assets/og.jpg">
+<meta property="og:url" content="https://testyfishy.dev/">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="style.css">
@@ -59,6 +60,8 @@
           <li>Godot 4.6</li><li>120 Hz</li><li>Maps v2, v3, v4</li><li>Free, GPLv3 license</li>
         </ul>
         <p class="links">
+          <a href="https://sidequestvr.com/app/64313/opensaberq3">Get it on SideQuest</a>
+          <a href="https://testyfishy.itch.io/open-saber-q3">itch.io</a>
           <a href="https://github.com/testyfishy/OpenSaberQ3/releases/latest">Download the APK</a>
           <a href="https://github.com/testyfishy/OpenSaberQ3">Source</a>
           <a href="https://github.com/testyfishy/OpenSaberQ3#download-and-install">How to install</a>
@@ -69,19 +72,37 @@
     <h2 class="label">Smaller projects</h2>
     <ul class="projects">
       <li>
+        <a href="https://github.com/testyfishy/duolinux">DuoLinux</a>
+        <span class="tag">Linux, C++</span>
+        <p>A fast, daily-drivable Linux for a pocket-sized, dual-screen handheld, the Retroid Pocket Duo Lite: Debian 13 and KDE Plasma 6, booting alongside the stock Android, which stays untouched. Content goes on the top screen and touch controls on the bottom one.</p>
+        <p>It comes with DuoStack, nine dual-screen apps for video, music, audiobooks, manga, e-books, retro games and PC games, plus an on-screen keyboard with offline voice typing. First alpha released in December 2026.</p>
+      </li>
+      <li>
+        <a href="https://github.com/testyfishy/OpenMobileGuac">OpenMobileGuac</a>
+        <span class="tag">TypeScript, C++</span>
+        <p>I use an iPhone and needed a good mobile client for self-hosted <a href="https://guacamole.apache.org/">Apache Guacamole</a> remote desktop servers, so I made one. It works on iOS and Android, with proper touch pointer modes, a keyboard bar with key combos, clipboard both ways and file transfer. No account, no telemetry.</p>
+        <p>The Android APK is on <a href="https://github.com/testyfishy/OpenMobileGuac/releases/latest">GitHub Releases</a>. The iPhone and iPad app is in TestFlight, with an App Store listing in preparation. Unofficial, and not affiliated with the Apache Software Foundation.</p>
+      </li>
+      <li>
+        <a href="https://github.com/testyfishy/STWOKE">STWOKE</a>
+        <span class="tag">Flutter</span>
+        <p>An offline pocket reference for acute stroke care, for clinicians and trainees: current AHA/ASA guideline pathways, an NIHSS scoring companion in six languages, stroke-code timers and an ASPECTS map. It collects no patient data and has no network access. Android APK on <a href="https://github.com/testyfishy/STWOKE/releases/latest">Releases</a>, iPhone through TestFlight.</p>
+        <p>An educational reference, not a medical device. Clinical judgment and local protocols always come first.</p>
+      </li>
+      <li>
         <a href="https://github.com/testyfishy/rmKavita">rmKavita</a>
         <span class="tag">Go</span>
-        <p>I wanted to read my manga on e-ink without copying files around. It streams pages from a Kavita server to the reMarkable Paper Pro and stores nothing.</p>
+        <p>I wanted to read my manga on e-ink without copying files around. It streams pages from a Kavita server to a reMarkable Paper Pro or, since version 0.4, a Kobo e-reader, and stores nothing.</p>
+      </li>
+      <li>
+        <a href="https://github.com/testyfishy/inkling2-mini-strixhalo-gufo">Inkling 2 Mini on Strix Halo</a>
+        <span class="tag">C++, HIP</span>
+        <p>Running Thinking Machines' Inkling 2 Mini language model locally on an AMD Strix Halo machine, with the weights at the precision they were released in. Against llama.cpp on the same machine it generates 1.6 times faster and reads a 32,000-token prompt 6.5 times faster, with matching output. Paused for now.</p>
       </li>
       <li>
         <a href="https://github.com/testyfishy/hp-omnibook-flip16-touchscreen-fix">HP OmniBook X Flip 16 on Linux</a>
         <span class="tag">C, Shell</span>
         <p>My laptop's touchscreen and auto-rotate didn't work on Linux, so I traced the bugs and fixed them. Then I measured how to stretch the battery. Three repos: <a href="https://github.com/testyfishy/hp-omnibook-flip16-touchscreen-fix">touchscreen</a>, <a href="https://github.com/testyfishy/hp-omnibook-flip16-ish-firmware">auto-rotate</a>, <a href="https://github.com/testyfishy/hp-omnibook-flip16-power-tuning">power tuning</a>.</p>
-      </li>
-      <li>
-        <a href="https://github.com/testyfishy/duolinux">DuoLinux</a>
-        <span class="tag">Linux</span>
-        <p>A full Linux desktop on a pocket-sized, dual-screen handheld, the Retroid Pocket Duo Lite. On hold for now.</p>
       </li>
     </ul>
     <p class="more"><a href="https://github.com/testyfishy?tab=repositories">All public repositories &rarr;</a></p>
@@ -124,7 +145,7 @@
     <h2 class="label">How to help</h2>
     <ol class="help">
       <li><strong>Try it and report bugs.</strong> Open an issue on the project. Your device model, OS version, and logs help the most.</li>
-      <li><strong>Own the same hardware?</strong> If you have a Quest 3, an OmniBook X Flip 16, or a reMarkable Paper Pro, test reports are gold.</li>
+      <li><strong>Own the same hardware?</strong> If you have a Quest 3, a Retroid Pocket Duo Lite, an OmniBook X Flip 16, a reMarkable Paper Pro or a Kobo, test reports are gold.</li>
       <li><strong>Send a pull request.</strong> Small and focused is best. For bigger changes, open an issue first so we can agree on the plan.</li>
     </ol>
     <p class="note">I'm a resident, so replies can take a few days. Thanks for your patience.</p>
