@@ -3,113 +3,166 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>Arankesh Mahadevan</title>
-<meta name="description" content="Arankesh Mahadevan builds free, open-source software in his spare time: OpenSaberQ3, DuoLinux, OpenMobileGuac, Linux hardware fixes, and self-hosted tools. Unpaid and non-commercial.">
+<title>Arankesh Mahadevan // testyfishy</title>
+<meta name="description" content="The build log of Arankesh Mahadevan: free, open-source software made in spare time. Now: DuoLinux, a daily-drivable Linux for the Retroid Pocket Duo Lite. Also OpenSaberQ3, OpenMobileGuac, STWOKE and Linux hardware fixes. Unpaid and non-commercial.">
 <link rel="canonical" href="https://testyfishy.dev/">
-<meta name="color-scheme" content="light dark">
-<script>
-  try { var t = localStorage.getItem("theme"); if (t === "light" || t === "dark") document.documentElement.dataset.theme = t; } catch (e) {}
-</script>
-<meta property="og:title" content="Arankesh Mahadevan">
-<meta property="og:description" content="I build free, open-source things for the devices I own.">
+<meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#000000">
+<meta property="og:title" content="Arankesh Mahadevan // testyfishy">
+<meta property="og:description" content="Build log: free, open-source things for the devices I own. Now: DuoLinux.">
 <meta property="og:image" content="https://testyfishy.dev/assets/og.jpg">
 <meta property="og:url" content="https://testyfishy.dev/">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="style.css">
+<!-- FONTLAB (preview only, removed before publishing): ?fontlab loads candidate fonts to compare. -->
+<script>if (/fontlab/.test(location.search)) document.write('<script src="assets/fontlab.js"><\/script>');</script>
 </head>
 <body>
 <header class="top">
-  <a class="mark" href="#top" aria-label="Home"><span aria-hidden="true">&gt;&lt;&gt;</span> testyfishy</a>
-  <nav>
-    <a href="#work">Work</a>
+  <a class="mark" href="#top" aria-label="Home"><span aria-hidden="true">&gt;&lt;&gt;</span>testyfishy</a>
+  <nav aria-label="Sections">
+    <a href="#now">Now</a>
+    <a href="#log">Log</a>
+    <a href="#work">Projects</a>
     <a href="#me">About</a>
     <a href="#contact">Contact</a>
-    <button class="theme" type="button" aria-label="Switch to dark mode" title="Light or dark">
-      <svg class="moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg>
-      <svg class="sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.5"/><path d="M12 2v2.5M12 19.5V22M2 12h2.5M19.5 12H22M4.9 4.9l1.8 1.8M17.3 17.3l1.8 1.8M4.9 19.1l1.8-1.8M17.3 6.7l1.8-1.8"/></svg>
-    </button>
   </nav>
 </header>
 
 <main id="top">
   <section class="hero">
-    <p class="eyebrow">Arankesh Mahadevan, MD</p>
-    <h1>I build open-source things for the devices I own.</h1>
-    <p class="lede">Hi, I'm Arankesh. I can stay with a problem I care about for days. When something I use doesn't work the way I want, I take it apart, fix it, and share the fix. Everything I make is free and open source.</p>
-    <p class="aside">By day, I'm a neurology resident in Salt Lake City.</p>
-    <p class="actions">
-      <a class="btn" href="#work">See my work</a>
-      <a class="btn ghost" href="https://github.com/testyfishy">GitHub</a>
-    </p>
+    <div>
+      <p class="eyebrow">Arankesh Mahadevan, MD // build log</p>
+      <h1>I build open-source things for the <em>devices I own</em>.</h1>
+      <p class="lede">Hi, I'm Arankesh. I can stay with a problem I care about for days. When something I use doesn't work the way I want, I take it apart, fix it, and share the fix. Everything I make is free and open source. This page is the log.</p>
+      <p class="aside">By day, I'm a neurology resident in Salt Lake City.</p>
+      <p class="actions">
+        <a class="btn" href="#now">Current build</a>
+        <a class="btn ghost" href="#log">Read the log</a>
+      </p>
+    </div>
+    <aside class="hud frame" aria-label="Status">
+      <p class="hud-title">// status</p>
+      <dl>
+        <dt>Focus</dt><dd><a href="#now">DuoLinux</a></dd>
+        <dt>Stage</dt><dd class="live">Alpha</dd>
+        <dt>Last entry</dt><dd><time datetime="2026-12-08">2026-12-08</time></dd>
+        <dt>Projects</dt><dd>6 public</dd>
+        <dt>Price</dt><dd>Free, always</dd>
+      </dl>
+    </aside>
   </section>
 
-  <section id="work">
-    <h2 class="label">My main project</h2>
-    <article class="feature">
-      <a href="https://github.com/testyfishy/OpenSaberQ3" class="shot">
-        <img src="assets/opensaberq3.webp" width="1280" height="640" alt="OpenSaberQ3: open-source rhythm game for Meta Quest 3">
+  <section id="now">
+    <h2 class="label"><b>01</b> Main project</h2>
+    <article class="feature frame">
+      <a href="https://github.com/testyfishy/duolinux" class="shot">
+        <img src="assets/duolinux.jpg" width="1280" height="640" alt="DuoLinux: Debian 13 and KDE Plasma 6 on the Retroid Pocket Duo Lite's two screens">
       </a>
       <div class="feature-body">
-        <h3>OpenSaberQ3</h3>
-        <p class="why">I love rhythm games. I wanted one on my Quest 3 that anyone could open up, fix, and improve.</p>
-        <p>A free, open-source rhythm game for Meta Quest 3. It plays community BeatSaver maps in every current format, runs at 120 Hz, and has an in-headset map browser and BeatLeader leaderboards.</p>
-        <p>This is where most of my spare time goes. It started as a fork of <a href="https://github.com/leandrodreamer/BeepSaber">BeepSaber</a>, a small open-source prototype, and I credit that work. Nearly everything listed above was <a href="https://github.com/testyfishy/OpenSaberQ3#since-the-fork">built since the fork</a>.</p>
-        <p class="fine">An independent project. It includes no assets, names or branding from any commercial game, and is not affiliated with or endorsed by Beat Games, Meta, BeatSaver or BeatLeader.</p>
+        <h3>DuoLinux</h3>
+        <p class="status">● Alpha · v0.1, December 2026 · in active work</p>
+        <p class="why">A pocket-sized, dual-screen handheld deserves a real Linux desktop, with both screens put to work.</p>
+        <p>DuoLinux is a fast, daily-drivable Linux for the Retroid Pocket Duo Lite: Debian 13 and KDE Plasma 6, booting alongside the stock Android, which stays untouched. Content goes on the top screen and touch controls on the bottom one.</p>
+        <p>It comes with DuoStack, nine dual-screen apps for video, music, audiobooks, manga, e-books, retro games and PC games, plus an on-screen keyboard with offline voice typing. Every game in its compatibility table was measured in real gameplay on the device.</p>
         <ul class="chips">
-          <li>Godot 4.6</li><li>120 Hz</li><li>Maps v2, v3, v4</li><li>Free, GPLv3 license</li>
+          <li>Debian 13</li><li>KDE Plasma 6</li><li>2 screens</li><li>9 apps</li><li>Free, GPLv3 license</li>
         </ul>
         <p class="links">
-          <a href="https://sidequestvr.com/app/64313/opensaberq3">Get it on SideQuest</a>
-          <a href="https://testyfishy.itch.io/open-saber-q3">itch.io</a>
-          <a href="https://github.com/testyfishy/OpenSaberQ3/releases/latest">Download the APK</a>
-          <a href="https://github.com/testyfishy/OpenSaberQ3">Source</a>
-          <a href="https://github.com/testyfishy/OpenSaberQ3#download-and-install">How to install</a>
+          <a href="https://github.com/testyfishy/duolinux">Source and guide</a>
+          <a href="https://github.com/testyfishy/duolinux/releases">Releases</a>
+          <a href="https://github.com/testyfishy/duolinux#-verified-game-performance-matrix">Game compatibility</a>
+          <a href="https://github.com/testyfishy/duolinux/issues/new/choose">Report a bug</a>
         </p>
       </div>
     </article>
+  </section>
 
-    <h2 class="label">Smaller projects</h2>
+  <section id="log">
+    <h2 class="label"><b>02</b> Log</h2>
+    <ol class="log" reversed>
+      <li>
+        <time datetime="2026-12-08">2026-12-08</time><span class="tag">DuoLinux</span>
+        <h3>23 more Steam games, tested in real play</h3>
+        <p>Three waves of Steam testing in two days, on the handheld itself, during actual gameplay rather than title screens. Every result went into the public compatibility table, including the ones that don't run well.</p>
+      </li>
+      <li>
+        <time datetime="2026-12-07">2026-12-07</time><span class="tag">DuoLinux</span>
+        <h3>Emulators, tuned until the frame rate held</h3>
+        <p>GameCube games locked at 30 frames per second and Dark Cloud on PS2 at 60, plus a nine-console benchmark matrix that shows the honest numbers, slow ones included.</p>
+      </li>
+      <li>
+        <time datetime="2026-12-04">2026-12-04</time><span class="tag">STWOKE</span>
+        <h3>An offline stroke pocket reference, v1.2</h3>
+        <p>Guideline pathways, an NIHSS companion in six languages, stroke-code timers and an ASPECTS map, with no network access and no patient data. An educational reference, not a medical device.</p>
+      </li>
+      <li>
+        <time datetime="2026-12-02">2026-12-02</time><span class="tag">DuoLinux</span>
+        <h3>First alpha released</h3>
+        <p>DuoLinux v0.1.0, followed a day later by DuoStack 0.1.1, the nine dual-screen apps.</p>
+      </li>
+      <li>
+        <time datetime="2026-11-21">2026-11-21</time><span class="tag">OpenMobileGuac</span>
+        <h3>Version 1.0 to 1.1.1 in one day</h3>
+        <p>A mobile client for self-hosted Apache Guacamole remote desktops, for iOS and Android: touch pointer modes, a keyboard bar with key combos, clipboard both ways and file transfer.</p>
+      </li>
+      <li>
+        <time datetime="2026-11-19">2026-11-19</time><span class="tag">rmKavita</span>
+        <h3>Kobo support in 0.4</h3>
+        <p>The e-ink manga reader that streams from a Kavita server now runs on Kobo e-readers too, not just the reMarkable Paper Pro.</p>
+      </li>
+      <li>
+        <time datetime="2026-11-17">2026-11-17</time><span class="tag">OpenSaberQ3</span>
+        <h3>v0.77: the rhythm game reaches 120 Hz and every map format</h3>
+        <p>Community BeatSaver maps in v2, v3 and v4 formats, an in-headset map browser and BeatLeader leaderboards. The project moved to GPLv3 on 2026-11-08.</p>
+      </li>
+      <li>
+        <time datetime="2026-11-13">2026-11-13</time><span class="tag">Diction</span>
+        <h3>Three changes merged upstream</h3>
+        <p>A bug fix, live text while you talk, and faster long dictations for Diction's self-hosted server, each measured against the original before I proposed it.</p>
+      </li>
+    </ol>
+  </section>
+
+  <section id="work">
+    <h2 class="label"><b>03</b> Projects</h2>
     <ul class="projects">
       <li>
-        <a href="https://github.com/testyfishy/duolinux">DuoLinux</a>
-        <span class="tag">Linux, C++</span>
-        <p>A fast, daily-drivable Linux for a pocket-sized, dual-screen handheld, the Retroid Pocket Duo Lite: Debian 13 and KDE Plasma 6, booting alongside the stock Android, which stays untouched. Content goes on the top screen and touch controls on the bottom one.</p>
-        <p>It comes with DuoStack, nine dual-screen apps for video, music, audiobooks, manga, e-books, retro games and PC games, plus an on-screen keyboard with offline voice typing. First alpha released in December 2026.</p>
+        <a class="name" href="https://github.com/testyfishy/OpenSaberQ3">OpenSaberQ3</a><span class="tag">Godot 4.6</span>
+        <p>A free, open-source rhythm game for Meta Quest 3. It plays community BeatSaver maps in every current format, runs at 120 Hz, and has an in-headset map browser and BeatLeader leaderboards. It started as a fork of <a href="https://github.com/leandrodreamer/BeepSaber">BeepSaber</a>, a small open-source prototype, and I credit that work; nearly everything in it was <a href="https://github.com/testyfishy/OpenSaberQ3#since-the-fork">built since the fork</a>.</p>
+        <p class="links"><a href="https://sidequestvr.com/app/64313/opensaberq3">SideQuest</a> <a href="https://testyfishy.itch.io/open-saber-q3">itch.io</a> <a href="https://github.com/testyfishy/OpenSaberQ3/releases/latest">APK</a></p>
+        <p class="fine">Independent. No assets, names or branding from any commercial game; not affiliated with or endorsed by Beat Games, Meta, BeatSaver or BeatLeader.</p>
       </li>
       <li>
-        <a href="https://github.com/testyfishy/OpenMobileGuac">OpenMobileGuac</a>
-        <span class="tag">TypeScript, C++</span>
-        <p>I use an iPhone and needed a good mobile client for self-hosted <a href="https://guacamole.apache.org/">Apache Guacamole</a> remote desktop servers, so I made one. It works on iOS and Android, with proper touch pointer modes, a keyboard bar with key combos, clipboard both ways and file transfer. No account, no telemetry.</p>
-        <p>The Android APK is on <a href="https://github.com/testyfishy/OpenMobileGuac/releases/latest">GitHub Releases</a>. The iPhone and iPad app is in TestFlight, with an App Store listing in preparation. Unofficial, and not affiliated with the Apache Software Foundation.</p>
+        <a class="name" href="https://github.com/testyfishy/OpenMobileGuac">OpenMobileGuac</a><span class="tag">TypeScript, C++</span>
+        <p>I use an iPhone and needed a good mobile client for self-hosted <a href="https://guacamole.apache.org/">Apache Guacamole</a> remote desktop servers, so I made one, for iOS and Android. No account, no telemetry.</p>
+        <p>The Android APK is on <a href="https://github.com/testyfishy/OpenMobileGuac/releases/latest">GitHub Releases</a>. The iPhone and iPad app is in TestFlight, with an App Store listing in preparation.</p>
+        <p class="fine">Unofficial; not affiliated with the Apache Software Foundation.</p>
       </li>
       <li>
-        <a href="https://github.com/testyfishy/STWOKE">STWOKE</a>
-        <span class="tag">Flutter</span>
-        <p>An offline pocket reference for acute stroke care, for clinicians and trainees: current AHA/ASA guideline pathways, an NIHSS scoring companion in six languages, stroke-code timers and an ASPECTS map. It collects no patient data and has no network access. Android APK on <a href="https://github.com/testyfishy/STWOKE/releases/latest">Releases</a>, iPhone through TestFlight.</p>
-        <p>An educational reference, not a medical device. Clinical judgment and local protocols always come first.</p>
+        <a class="name" href="https://github.com/testyfishy/STWOKE">STWOKE</a><span class="tag">Flutter</span>
+        <p>An offline pocket reference for acute stroke care, for clinicians and trainees: current AHA/ASA guideline pathways, an NIHSS scoring companion in six languages, stroke-code timers and an ASPECTS map. No patient data, no network access. Android APK on <a href="https://github.com/testyfishy/STWOKE/releases/latest">Releases</a>, iPhone through TestFlight.</p>
+        <p class="fine">An educational reference, not a medical device. Clinical judgment and local protocols always come first.</p>
       </li>
       <li>
-        <a href="https://github.com/testyfishy/rmKavita">rmKavita</a>
-        <span class="tag">Go</span>
+        <a class="name" href="https://github.com/testyfishy/rmKavita">rmKavita</a><span class="tag">Go</span>
         <p>I wanted to read my manga on e-ink without copying files around. It streams pages from a Kavita server to a reMarkable Paper Pro or, since version 0.4, a Kobo e-reader, and stores nothing.</p>
       </li>
-      <li>
-        <a href="https://github.com/testyfishy/hp-omnibook-flip16-touchscreen-fix">HP OmniBook X Flip 16 on Linux</a>
-        <span class="tag">C, Shell</span>
+      <li class="wide">
+        <a class="name" href="https://github.com/testyfishy/hp-omnibook-flip16-touchscreen-fix">HP OmniBook X Flip 16 on Linux</a><span class="tag">C, Shell</span>
         <p>My laptop's touchscreen and auto-rotate didn't work on Linux, so I traced the bugs and fixed them. Then I measured how to stretch the battery. Three repos: <a href="https://github.com/testyfishy/hp-omnibook-flip16-touchscreen-fix">touchscreen</a>, <a href="https://github.com/testyfishy/hp-omnibook-flip16-ish-firmware">auto-rotate</a>, <a href="https://github.com/testyfishy/hp-omnibook-flip16-power-tuning">power tuning</a>.</p>
       </li>
     </ul>
     <p class="more"><a href="https://github.com/testyfishy?tab=repositories">All public repositories &rarr;</a></p>
 
-    <h2 class="label bench-label">Contributions to other projects</h2>
+    <h2 class="label" style="margin-top:3rem"><b>04</b> Contributions to other projects</h2>
     <ul class="projects">
-      <li>
-        <a href="https://github.com/DictionLabs/Diction">Diction</a>
-        <span class="tag">Merged</span>
+      <li class="wide">
+        <a class="name" href="https://github.com/DictionLabs/Diction">Diction</a><span class="tag">Merged</span>
         <p>An open-source iPhone dictation keyboard that can run on your own server. I dictate a lot, and on a self-hosted server the text only appeared after I stopped talking, and long dictations took many seconds to come back.</p>
         <p><strong>What I did.</strong> I found and fixed a bug that made longer recordings fall back to the slow path, then built two features for the server: live text that appears while you talk, and a faster result for long dictations. I measured each one against the original before proposing it.</p>
-        <p><strong>Outcome.</strong> The maintainer merged all three into the main project in November 2026: <a href="https://github.com/DictionLabs/Diction/pull/31">the fix</a>, <a href="https://github.com/DictionLabs/Diction/pull/32">live text</a> and <a href="https://github.com/DictionLabs/Diction/pull/33">faster long dictations</a>. The work is finished and now lives there. <a href="https://github.com/testyfishy/Diction">My fork</a> keeps the test tools and measurements.</p>
+        <p><strong>Outcome.</strong> The maintainer merged all three into the main project in November 2026: <a href="https://github.com/DictionLabs/Diction/pull/31">the fix</a>, <a href="https://github.com/DictionLabs/Diction/pull/32">live text</a> and <a href="https://github.com/DictionLabs/Diction/pull/33">faster long dictations</a>. <a href="https://github.com/testyfishy/Diction">My fork</a> keeps the test tools and measurements.</p>
       </li>
     </ul>
   </section>
@@ -128,7 +181,7 @@
   </section>
 
   <section id="me">
-    <h2 class="label">About me</h2>
+    <h2 class="label"><b>05</b> About me</h2>
     <div class="about">
       <p>I live in Salt Lake City. I'm a neurology resident at the University of Utah, where I care for people with stroke. (<a href="https://medicine.utah.edu/neurology/residents/arankesh-mahadevan">My resident profile</a>.)</p>
       <p>I'm mostly self-taught. I learned statistics and R one research project at a time, and I learn software the same way. Medicine taught me to write things down and check my work, so each project has notes on what I tried, what broke, and the numbers behind each change.</p>
@@ -136,17 +189,17 @@
   </section>
 
   <section id="help">
-    <h2 class="label">How to help</h2>
+    <h2 class="label"><b>06</b> How to help</h2>
     <ol class="help">
       <li><strong>Try it and report bugs.</strong> Open an issue on the project. Your device model, OS version, and logs help the most.</li>
-      <li><strong>Own the same hardware?</strong> If you have a Quest 3, a Retroid Pocket Duo Lite, an OmniBook X Flip 16, a reMarkable Paper Pro or a Kobo, test reports are gold.</li>
+      <li><strong>Own the same hardware?</strong> If you have a Retroid Pocket Duo Lite, a Quest 3, an OmniBook X Flip 16, a reMarkable Paper Pro or a Kobo, test reports are gold.</li>
       <li><strong>Have an idea or a fix?</strong> Open an issue and describe it there. I'd rather talk a change through first, so please don't send a pull request unless we've agreed on it in an issue.</li>
     </ol>
     <p class="note">I'm a resident, so replies can take a few days. Thanks for your patience.</p>
   </section>
 
   <section id="contact">
-    <h2 class="label">Say hello</h2>
+    <h2 class="label"><b>07</b> Say hello</h2>
     <ul class="contact">
       <li><span>Email</span><a href="mailto:testyfishy@outlook.com">testyfishy@outlook.com</a></li>
       <li><span>GitHub</span><a href="https://github.com/testyfishy">testyfishy</a></li>
@@ -155,24 +208,8 @@
   </section>
 </main>
 
-<script>
-  (function () {
-    var root = document.documentElement, btn = document.querySelector(".theme");
-    var dark = window.matchMedia("(prefers-color-scheme: dark)");
-    function current() { return root.dataset.theme || (dark.matches ? "dark" : "light"); }
-    function label() { btn.setAttribute("aria-label", current() === "dark" ? "Switch to light mode" : "Switch to dark mode"); }
-    btn.addEventListener("click", function () {
-      var next = current() === "dark" ? "light" : "dark";
-      root.dataset.theme = next;
-      try { localStorage.setItem("theme", next); } catch (e) {}
-      label();
-    });
-    dark.addEventListener("change", label);
-    label();
-  })();
-</script>
 <footer>
-  <p>Arankesh Mahadevan. A personal, non-commercial site. I receive no payment for any project here. Views are my own, not my employer's. Nothing here is medical advice.</p>
+  <p>// Arankesh Mahadevan. A personal, non-commercial site. I receive no payment for any project here. Views are my own, not my employer's. Nothing here is medical advice.</p>
 </footer>
 </body>
 </html>
