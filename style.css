@@ -49,10 +49,16 @@ a { color: var(--accent); text-underline-offset: 3px; }
 a:hover { text-decoration-thickness: 2px; }
 img { display: block; max-width: 100%; height: auto; }
 
-.top, main, footer { max-width: var(--max); margin: 0 auto; padding: 0 1.25rem; }
+/* Side padding never goes under a notch or camera cutout (phones and foldables held sideways). */
+.top, main, footer {
+  max-width: var(--max); margin: 0 auto;
+  padding-left: max(var(--pad, 1.25rem), env(safe-area-inset-left));
+  padding-right: max(var(--pad, 1.25rem), env(safe-area-inset-right));
+}
 
 .top {
-  display: flex; align-items: center; justify-content: space-between;
+  display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between;
+  gap: 0.5rem 1rem;
   padding-top: 1.25rem; padding-bottom: 1.25rem;
 }
 .mark { color: var(--fg); text-decoration: none; font-weight: 600; letter-spacing: -0.01em; }
@@ -182,3 +188,67 @@ footer p {
   dl, .contact li { grid-template-columns: 4.5rem 1fr; }
 }
 .fine { font-size: 0.85rem; color: var(--muted); }
+
+/* Very narrow screens, such as a foldable's outer display. */
+@media (max-width: 380px) {
+  :root { --pad: 1rem; }
+  .top nav { gap: 0.6rem; }
+  .top nav a { font-size: 0.85rem; }
+}
+
+/* Tablets and unfolded foldables held upright: same single column, more room around it. */
+@media (min-width: 48em) {
+  :root { --pad: 2rem; }
+}
+@media (min-width: 60em) and (orientation: portrait) {
+  :root { --max: 50rem; }
+  body { font-size: 18px; }
+}
+
+/* Phones and foldables held sideways: little height, so tighten the vertical spacing. */
+@media (orientation: landscape) and (max-height: 540px) {
+  .hero { padding-top: 1.5rem; }
+  h1 { font-size: clamp(1.8rem, 3.6vw, 2.2rem); }
+  section { padding-top: 2rem; }
+  .top { padding-top: 0.75rem; padding-bottom: 0.75rem; }
+}
+
+/* Laptop and desktop screens, 16:9, 16:10 and 4:3: the intro sits on the left, the work scrolls on the right. */
+@media (min-width: 64em) and (orientation: landscape) {
+  :root { --max: 82rem; --pad: 2.5rem; }
+  main {
+    display: grid;
+    grid-template-columns: clamp(17rem, 28vw, 24rem) minmax(0, 46rem);
+    column-gap: clamp(3rem, 6vw, 7rem);
+    justify-content: center;
+    align-items: start;
+  }
+  .hero { grid-column: 1; grid-row: 1 / span 10; padding-top: 3rem; }
+  .hero h1 { font-size: clamp(2.2rem, 3.4vw, 3.1rem); }
+  main > section:not(.hero) { grid-column: 2; }
+}
+/* Keep the intro in view while scrolling, when the screen is tall enough to show all of it. */
+@media (min-width: 64em) and (orientation: landscape) and (min-height: 680px) {
+  .hero { position: sticky; top: 0; }
+}
+
+/* Dual-screen and foldable devices that report a vertical hinge (book posture):
+   the intro gets the left screen and the work gets the right, so no text crosses the fold. */
+@media (horizontal-viewport-segments: 2) {
+  :root { --max: none; }
+  main {
+    display: grid;
+    grid-template-columns: env(viewport-segment-width 0 0, 1fr) env(viewport-segment-width 1 0, 1fr);
+    column-gap: calc(env(viewport-segment-left 1 0, 0px) - env(viewport-segment-right 0 0, 0px));
+    align-items: start;
+    padding-left: 0; padding-right: 0;
+  }
+  .hero {
+    grid-column: 1; grid-row: 1 / span 10;
+    position: sticky; top: 0; max-height: 100dvh; overflow-y: auto;
+    padding: 2rem 1.5rem 2rem max(1.5rem, env(safe-area-inset-left));
+  }
+  main > section:not(.hero) { grid-column: 2; padding-left: 1.5rem; padding-right: 1.5rem; }
+  .top, footer { padding-left: calc(env(viewport-segment-left 1 0, 50vw) + 1.5rem); }
+  .top { justify-content: flex-start; }
+}
