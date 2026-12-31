@@ -4,12 +4,12 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Arankesh Mahadevan // testyfishy</title>
-<meta name="description" content="The build log of Arankesh Mahadevan: free, open-source software made in spare time. Now: DuoLinux, a daily-drivable Linux for the Retroid Pocket Duo Lite, and Full Row, a catalog for manga, games and card collections. Unpaid and non-commercial.">
+<meta name="description" content="The build log of Arankesh Mahadevan: free, open-source software made in spare time. Now: DuoLinux, a daily-drivable Linux for the Retroid Pocket Duo Lite, and Full Row, a catalog for manga, games and card collections, and OpenMobileGuac, a remote desktop app. Unpaid and non-commercial.">
 <link rel="canonical" href="https://testyfishy.dev/">
 <meta name="color-scheme" content="dark">
 <meta name="theme-color" content="#000000">
 <meta property="og:title" content="Arankesh Mahadevan // testyfishy">
-<meta property="og:description" content="Build log: free, open-source things that solve my own problems. Now: DuoLinux and Full Row.">
+<meta property="og:description" content="Build log: free, open-source things that solve my own problems. Now: DuoLinux, Full Row and OpenMobileGuac.">
 <meta property="og:image" content="https://testyfishy.dev/assets/og.jpg">
 <meta property="og:url" content="https://testyfishy.dev/">
 <meta name="twitter:card" content="summary_large_image">
@@ -46,7 +46,7 @@
     <aside class="hud frame" aria-label="Status">
       <p class="hud-title">// status</p>
       <dl>
-        <dt>Focus</dt><dd><a href="#duolinux">DuoLinux</a>, <a href="#fullrow">Full Row</a></dd>
+        <dt>Focus</dt><dd><a href="#duolinux">DuoLinux</a>, <a href="#fullrow">Full Row</a>, <a href="#openmobileguac">OpenMobileGuac</a></dd>
         <dt>Stage</dt><dd class="live">In active work</dd>
         <dt>Last entry</dt><dd><time datetime="2026-12-30">2026-12-30</time></dd>
         <dt>Projects</dt><dd>7 public</dd>
@@ -98,6 +98,28 @@
           <a href="https://github.com/testyfishy/personal-library/issues/new/choose">Suggest something</a>
         </p>
         <p class="fine">The covers in the picture are made up. Not affiliated with or endorsed by Wizards of the Coast, Nintendo, Creatures or GAME FREAK.</p>
+      </div>
+    </article>
+
+    <article class="feature frame" id="openmobileguac">
+      <a href="https://github.com/testyfishy/OpenMobileGuac" class="shot">
+        <img src="assets/openmobileguac.jpg" width="1280" height="1000" loading="lazy" alt="OpenMobileGuac on a phone: a remote desktop with an extra key bar, gesture settings and the options menu">
+      </a>
+      <div class="feature-body">
+        <h3>OpenMobileGuac</h3>
+        <p class="status">● v3.2.1 · Android and iPhone · in active work</p>
+        <p class="why">I use an iPhone and needed a good way to reach my own computers from it. I love working on this one, and I use it every day.</p>
+        <p>OpenMobileGuac is a remote desktop app for phones and tablets. It works with self-hosted <a href="https://guacamole.apache.org/">Apache Guacamole</a> servers and, since version 2.1, directly with VNC computers on your network. It's built for touch, with sharp text, a bar of extra keys, and dictation that is recognized on the phone.</p>
+        <p>No account, no telemetry. A built-in demo lets you try it before you connect to anything. The iPhone and iPad app is in TestFlight, with an App Store listing in preparation.</p>
+        <ul class="chips">
+          <li>TypeScript, C++</li><li>iOS and Android</li><li>Guacamole</li><li>VNC</li><li>GPLv3</li>
+        </ul>
+        <p class="links">
+          <a href="https://github.com/testyfishy/OpenMobileGuac">Source and guide</a>
+          <a href="https://github.com/testyfishy/OpenMobileGuac/releases/latest">Android APK</a>
+          <a href="https://github.com/testyfishy/OpenMobileGuac/issues">Report a bug</a>
+        </p>
+        <p class="fine">Unofficial; not affiliated with the Apache Software Foundation.</p>
       </div>
     </article>
   </section>
@@ -161,13 +183,7 @@
   <section id="work">
     <h2 class="label"><b>03</b> More projects</h2>
     <ul class="projects">
-      <li>
-        <a class="name" href="https://github.com/testyfishy/OpenMobileGuac">OpenMobileGuac</a><span class="tag">TypeScript, C++</span>
-        <p>I use an iPhone and needed a good mobile client for my own remote desktops, so I made one, for iOS and Android. It works with <a href="https://guacamole.apache.org/">Apache Guacamole</a> servers and, since version 2.1, directly with VNC. I love working on it, and I use it every day. No account, no telemetry.</p>
-        <p>The Android APK is on <a href="https://github.com/testyfishy/OpenMobileGuac/releases/latest">GitHub Releases</a>. The iPhone and iPad app is in TestFlight, with an App Store listing in preparation.</p>
-        <p class="fine">Unofficial; not affiliated with the Apache Software Foundation.</p>
-      </li>
-      <li>
+      <li class="wide">
         <a class="name" href="https://github.com/testyfishy/STWOKE">STWOKE</a><span class="tag">Flutter</span>
         <p>An offline pocket reference for acute stroke care, for clinicians and trainees: current AHA/ASA guideline pathways, five treatment flowsheets, an NIHSS scoring companion in six languages, stroke-code timers and an ASPECTS map. No patient data, no network access. Android APK on <a href="https://github.com/testyfishy/STWOKE/releases/latest">Releases</a>, iPhone through TestFlight.</p>
         <p class="fine">An educational reference, not a medical device. Clinical judgment and local protocols always come first.</p>
