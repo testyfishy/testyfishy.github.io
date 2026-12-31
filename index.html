@@ -4,12 +4,12 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Arankesh Mahadevan // testyfishy</title>
-<meta name="description" content="The build log of Arankesh Mahadevan: free, open-source software made in spare time. Now: DuoLinux, a daily-drivable Linux for the Retroid Pocket Duo Lite. Also OpenSaberQ3, OpenMobileGuac, STWOKE and Linux hardware fixes. Unpaid and non-commercial.">
+<meta name="description" content="The build log of Arankesh Mahadevan: free, open-source software made in spare time. Now: DuoLinux, a daily-drivable Linux for the Retroid Pocket Duo Lite, and Full Row, a catalog for manga, games and card collections. Unpaid and non-commercial.">
 <link rel="canonical" href="https://testyfishy.dev/">
 <meta name="color-scheme" content="dark">
 <meta name="theme-color" content="#000000">
 <meta property="og:title" content="Arankesh Mahadevan // testyfishy">
-<meta property="og:description" content="Build log: free, open-source things for the devices I own. Now: DuoLinux.">
+<meta property="og:description" content="Build log: free, open-source things that solve my own problems. Now: DuoLinux and Full Row.">
 <meta property="og:image" content="https://testyfishy.dev/assets/og.jpg">
 <meta property="og:url" content="https://testyfishy.dev/">
 <meta name="twitter:card" content="summary_large_image">
@@ -35,47 +35,69 @@
   <section class="hero">
     <div>
       <p class="eyebrow">Arankesh Mahadevan, MD // build log</p>
-      <h1>I build open-source things for the <em>devices I own</em>.</h1>
+      <h1>I build open-source things to solve <em>my own problems</em>.</h1>
       <p class="lede">Hi, I'm Arankesh. I can stay with a problem I care about for days. When something I use doesn't work the way I want, I take it apart, fix it, and share the fix. Everything I make is free and open source. This page is the log.</p>
       <p class="aside">By day, I'm a neurology resident in Salt Lake City.</p>
       <p class="actions">
-        <a class="btn" href="#now">Current build</a>
+        <a class="btn" href="#now">Current builds</a>
         <a class="btn ghost" href="#log">Read the log</a>
       </p>
     </div>
     <aside class="hud frame" aria-label="Status">
       <p class="hud-title">// status</p>
       <dl>
-        <dt>Focus</dt><dd><a href="#now">DuoLinux</a></dd>
-        <dt>Stage</dt><dd class="live">Alpha</dd>
-        <dt>Last entry</dt><dd><time datetime="2026-12-08">2026-12-08</time></dd>
-        <dt>Projects</dt><dd>6 public</dd>
+        <dt>Focus</dt><dd><a href="#duolinux">DuoLinux</a>, <a href="#fullrow">Full Row</a></dd>
+        <dt>Stage</dt><dd class="live">In active work</dd>
+        <dt>Last entry</dt><dd><time datetime="2026-12-30">2026-12-30</time></dd>
+        <dt>Projects</dt><dd>7 public</dd>
         <dt>Price</dt><dd>Free, always</dd>
       </dl>
     </aside>
   </section>
 
   <section id="now">
-    <h2 class="label"><b>01</b> Main project</h2>
-    <article class="feature frame">
+    <h2 class="label"><b>01</b> Main projects</h2>
+    <article class="feature frame" id="duolinux">
       <a href="https://github.com/testyfishy/duolinux" class="shot">
-        <img src="assets/duolinux.jpg" width="1280" height="640" alt="DuoLinux: Debian 13 and KDE Plasma 6 on the Retroid Pocket Duo Lite's two screens">
+        <img src="assets/duolinux.jpg" width="1600" height="740" alt="DuoLinux: Debian 13 and KDE Plasma 6 on the Retroid Pocket Duo Lite's two screens">
       </a>
       <div class="feature-body">
         <h3>DuoLinux</h3>
-        <p class="status">● Alpha · v0.1, December 2026 · in active work</p>
+        <p class="status">● Alpha · v0.2.0 · in active work</p>
         <p class="why">A pocket-sized, dual-screen handheld deserves a real Linux desktop, with both screens put to work.</p>
-        <p>DuoLinux is a fast, daily-drivable Linux for the Retroid Pocket Duo Lite: Debian 13 and KDE Plasma 6, booting alongside the stock Android, which stays untouched. Content goes on the top screen and touch controls on the bottom one.</p>
-        <p>It comes with DuoStack, nine dual-screen apps for video, music, audiobooks, manga, e-books, retro games and PC games, plus an on-screen keyboard with offline voice typing. Every game in its compatibility table was measured in real gameplay on the device.</p>
+        <p>I'm proud of how far this got in two months. DuoLinux is a fast, daily-drivable Linux for the Retroid Pocket Duo Lite: Debian 13 and KDE Plasma 6, booting alongside the stock Android, which stays untouched. Content goes on the top screen and touch controls on the bottom one.</p>
+        <p>It comes with DuoStack, nine dual-screen apps for video, music, audiobooks, manga, e-books, retro games and PC games, plus an on-screen keyboard with offline voice typing. I tested 59 games in real play on the device, and the table shows the ones that don't run well too.</p>
         <ul class="chips">
-          <li>Debian 13</li><li>KDE Plasma 6</li><li>2 screens</li><li>9 apps</li><li>Free, GPLv3 license</li>
+          <li>Debian 13</li><li>KDE Plasma 6</li><li>2 screens</li><li>9 apps</li><li>59 games tested</li><li>GPLv3</li>
         </ul>
         <p class="links">
           <a href="https://github.com/testyfishy/duolinux">Source and guide</a>
           <a href="https://github.com/testyfishy/duolinux/releases">Releases</a>
-          <a href="https://github.com/testyfishy/duolinux#-verified-game-performance-matrix">Game compatibility</a>
+          <a href="https://github.com/testyfishy/duolinux/blob/main/docs/GAME_COMPATIBILITY.md">Game compatibility</a>
           <a href="https://github.com/testyfishy/duolinux/issues/new/choose">Report a bug</a>
         </p>
+      </div>
+    </article>
+
+    <article class="feature frame" id="fullrow">
+      <a href="https://github.com/testyfishy/personal-library" class="shot">
+        <img src="assets/fullrow.jpg" width="1280" height="1000" loading="lazy" alt="Full Row on a phone: a wall of manga covers, a series with a missing volume, and games by platform">
+      </a>
+      <div class="feature-body">
+        <h3>Full Row</h3>
+        <p class="status">● v1.12 · new in December 2026 · in active work</p>
+        <p class="why">I've collected manga, games and cards for years, and the apps for keeping track of them showed me ads or asked for money.</p>
+        <p>So I built my own. Full Row is a catalog for manga, light novels, books, games, consoles, and Magic and Pok&eacute;mon cards. Scan a barcode or a card with your phone, see which volumes you're missing and what's coming out, and check whether you already own something while you're in the shop, even with no signal.</p>
+        <p>Your collection stays on a small server that you run at home. No ads, no subscription, no limit.</p>
+        <ul class="chips">
+          <li>Flutter</li><li>Python</li><li>Docker</li><li>Works offline</li><li>AGPLv3</li>
+        </ul>
+        <p class="links">
+          <a href="https://github.com/testyfishy/personal-library">Source and screenshots</a>
+          <a href="https://github.com/testyfishy/personal-library/blob/main/docs/server.md">Server guide</a>
+          <a href="https://github.com/testyfishy/personal-library/issues/new/choose">Suggest something</a>
+        </p>
+        <p class="fine">The covers in the picture are made up. Not affiliated with or endorsed by Wizards of the Coast, Nintendo, Creatures or GAME FREAK.</p>
       </div>
     </article>
   </section>
@@ -84,19 +106,29 @@
     <h2 class="label"><b>02</b> Log</h2>
     <ol class="log" reversed>
       <li>
-        <time datetime="2026-12-08">2026-12-08</time><span class="tag">DuoLinux</span>
-        <h3>23 more Steam games, tested in real play</h3>
-        <p>Three waves of Steam testing in two days, on the handheld itself, during actual gameplay rather than title screens. Every result went into the public compatibility table, including the ones that don't run well.</p>
+        <time datetime="2026-12-30">2026-12-30</time><span class="tag">Full Row</span>
+        <h3>My collection app gets a name, and opens up to everyone</h3>
+        <p>What began as a personal catalog on December 28 is now Full Row. It has a sample collection, so you can look around before you set up a server.</p>
       </li>
       <li>
-        <time datetime="2026-12-07">2026-12-07</time><span class="tag">DuoLinux</span>
-        <h3>Emulators, tuned until the frame rate held</h3>
-        <p>GameCube games locked at 30 frames per second and Dark Cloud on PS2 at 60, plus a nine-console benchmark matrix that shows the honest numbers, slow ones included.</p>
+        <time datetime="2026-12-26">2026-12-26</time><span class="tag">DuoLinux</span>
+        <h3>All 251 songs of one rhythm game, measured</h3>
+        <p>Hatsune Miku: Project DIVA Mega Mix+ is a demanding PC game for a small handheld, so I measured every song in it. 200 of the 251 run at 40 frames per second or better.</p>
       </li>
       <li>
-        <time datetime="2026-12-04">2026-12-04</time><span class="tag">STWOKE</span>
-        <h3>An offline stroke pocket reference, v1.2</h3>
-        <p>Guideline pathways, an NIHSS companion in six languages, stroke-code timers and an ASPECTS map, with no network access and no patient data. An educational reference, not a medical device.</p>
+        <time datetime="2026-12-20">2026-12-20</time><span class="tag">OpenMobileGuac</span>
+        <h3>Version 3: dictate into a remote computer</h3>
+        <p>Speak, and the text appears on the remote computer, with the speech recognized on the phone. Two days earlier, version 2.1 learned to connect straight to VNC computers, without a Guacamole server in between.</p>
+      </li>
+      <li>
+        <time datetime="2026-12-18">2026-12-18</time><span class="tag">STWOKE</span>
+        <h3>v1.3: five flowsheets, and room for two screens</h3>
+        <p>Offline flowsheets for antiplatelets, anticoagulation, blood pressure, lipids and glucose, and a side-by-side layout for foldable phones. An educational reference, not a medical device.</p>
+      </li>
+      <li>
+        <time datetime="2026-12-12">2026-12-12</time><span class="tag">DuoLinux</span>
+        <h3>v0.2.0 released</h3>
+        <p>A newer kernel and graphics driver, steadier emulators, and a way to send in your own game results.</p>
       </li>
       <li>
         <time datetime="2026-12-02">2026-12-02</time><span class="tag">DuoLinux</span>
@@ -127,32 +159,34 @@
   </section>
 
   <section id="work">
-    <h2 class="label"><b>03</b> Projects</h2>
+    <h2 class="label"><b>03</b> More projects</h2>
     <ul class="projects">
       <li>
-        <a class="name" href="https://github.com/testyfishy/OpenSaberQ3">OpenSaberQ3</a><span class="tag">Godot 4.6</span>
-        <p>A free, open-source rhythm game for Meta Quest 3. It plays community BeatSaver maps in every current format, runs at 120 Hz, and has an in-headset map browser and BeatLeader leaderboards. It started as a fork of <a href="https://github.com/leandrodreamer/BeepSaber">BeepSaber</a>, a small open-source prototype, and I credit that work; nearly everything in it was <a href="https://github.com/testyfishy/OpenSaberQ3#since-the-fork">built since the fork</a>.</p>
-        <p class="links"><a href="https://sidequestvr.com/app/64313/opensaberq3">SideQuest</a> <a href="https://testyfishy.itch.io/open-saber-q3">itch.io</a> <a href="https://github.com/testyfishy/OpenSaberQ3/releases/latest">APK</a></p>
-        <p class="fine">Independent. No assets, names or branding from any commercial game; not affiliated with or endorsed by Beat Games, Meta, BeatSaver or BeatLeader.</p>
-      </li>
-      <li>
         <a class="name" href="https://github.com/testyfishy/OpenMobileGuac">OpenMobileGuac</a><span class="tag">TypeScript, C++</span>
-        <p>I use an iPhone and needed a good mobile client for self-hosted <a href="https://guacamole.apache.org/">Apache Guacamole</a> remote desktop servers, so I made one, for iOS and Android. No account, no telemetry.</p>
+        <p>I use an iPhone and needed a good mobile client for my own remote desktops, so I made one, for iOS and Android. It works with <a href="https://guacamole.apache.org/">Apache Guacamole</a> servers and, since version 2.1, directly with VNC. No account, no telemetry.</p>
         <p>The Android APK is on <a href="https://github.com/testyfishy/OpenMobileGuac/releases/latest">GitHub Releases</a>. The iPhone and iPad app is in TestFlight, with an App Store listing in preparation.</p>
         <p class="fine">Unofficial; not affiliated with the Apache Software Foundation.</p>
       </li>
       <li>
         <a class="name" href="https://github.com/testyfishy/STWOKE">STWOKE</a><span class="tag">Flutter</span>
-        <p>An offline pocket reference for acute stroke care, for clinicians and trainees: current AHA/ASA guideline pathways, an NIHSS scoring companion in six languages, stroke-code timers and an ASPECTS map. No patient data, no network access. Android APK on <a href="https://github.com/testyfishy/STWOKE/releases/latest">Releases</a>, iPhone through TestFlight.</p>
+        <p>An offline pocket reference for acute stroke care, for clinicians and trainees: current AHA/ASA guideline pathways, five treatment flowsheets, an NIHSS scoring companion in six languages, stroke-code timers and an ASPECTS map. No patient data, no network access. Android APK on <a href="https://github.com/testyfishy/STWOKE/releases/latest">Releases</a>, iPhone through TestFlight.</p>
         <p class="fine">An educational reference, not a medical device. Clinical judgment and local protocols always come first.</p>
       </li>
+    </ul>
+
+    <h3 class="sub">Earlier work</h3>
+    <ul class="earlier">
       <li>
-        <a class="name" href="https://github.com/testyfishy/rmKavita">rmKavita</a><span class="tag">Go</span>
-        <p>I wanted to read my manga on e-ink without copying files around. It streams pages from a Kavita server to a reMarkable Paper Pro or, since version 0.4, a Kobo e-reader, and stores nothing.</p>
+        <a class="name" href="https://github.com/testyfishy/OpenSaberQ3">OpenSaberQ3</a>
+        <p>A free rhythm game for Meta Quest 3 that plays community BeatSaver maps at 120 Hz. It started as a fork of <a href="https://github.com/leandrodreamer/BeepSaber">BeepSaber</a>, and most of it was <a href="https://github.com/testyfishy/OpenSaberQ3#since-the-fork">built since</a>. Get it on <a href="https://sidequestvr.com/app/64313/opensaberq3">SideQuest</a>, <a href="https://testyfishy.itch.io/open-saber-q3">itch.io</a> or as an <a href="https://github.com/testyfishy/OpenSaberQ3/releases/latest">APK</a>. <span class="fine">Independent. No assets, names or branding from any commercial game; not affiliated with or endorsed by Beat Games, Meta, BeatSaver or BeatLeader.</span></p>
       </li>
-      <li class="wide">
-        <a class="name" href="https://github.com/testyfishy/hp-omnibook-flip16-touchscreen-fix">HP OmniBook X Flip 16 on Linux</a><span class="tag">C, Shell</span>
-        <p>My laptop's touchscreen and auto-rotate didn't work on Linux, so I traced the bugs and fixed them. Then I measured how to stretch the battery. Three repos: <a href="https://github.com/testyfishy/hp-omnibook-flip16-touchscreen-fix">touchscreen</a>, <a href="https://github.com/testyfishy/hp-omnibook-flip16-ish-firmware">auto-rotate</a>, <a href="https://github.com/testyfishy/hp-omnibook-flip16-power-tuning">power tuning</a>.</p>
+      <li>
+        <a class="name" href="https://github.com/testyfishy/rmKavita">rmKavita</a>
+        <p>Reads manga from a Kavita server on e-ink, on a reMarkable Paper Pro or a Kobo. It streams the pages and stores nothing.</p>
+      </li>
+      <li>
+        <a class="name" href="https://github.com/testyfishy/hp-omnibook-flip16-touchscreen-fix">HP OmniBook X Flip 16 on Linux</a>
+        <p>My laptop's <a href="https://github.com/testyfishy/hp-omnibook-flip16-touchscreen-fix">touchscreen</a> and <a href="https://github.com/testyfishy/hp-omnibook-flip16-ish-firmware">auto-rotate</a> didn't work on Linux, so I traced the bugs and fixed them. Then I measured how to <a href="https://github.com/testyfishy/hp-omnibook-flip16-power-tuning">stretch the battery</a>.</p>
       </li>
     </ul>
     <p class="more"><a href="https://github.com/testyfishy?tab=repositories">All public repositories &rarr;</a></p>
@@ -193,7 +227,7 @@
     <h2 class="label"><b>06</b> How to help</h2>
     <ol class="help">
       <li><strong>Try it and report bugs.</strong> Open an issue on the project. Your device model, OS version, and logs help the most.</li>
-      <li><strong>Own the same hardware?</strong> If you have a Retroid Pocket Duo Lite, a Quest 3, an OmniBook X Flip 16, a reMarkable Paper Pro or a Kobo, test reports are gold.</li>
+      <li><strong>Own the same hardware?</strong> If you have a Retroid Pocket Duo Lite, a Quest 3, an OmniBook X Flip 16, a reMarkable Paper Pro or a Kobo, test reports are gold. So are reports from anyone with a shelf to catalog.</li>
       <li><strong>Have an idea or a fix?</strong> Open an issue and describe it there. Issues are the only way I take requests, so please don't send pull requests.</li>
     </ol>
     <p class="note">I'm a resident, so replies can take a few days. Thanks for your patience.</p>

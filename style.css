@@ -122,6 +122,9 @@ h1 em { font-style: normal; color: var(--cobalt-text); }
 .links { display: flex; flex-wrap: wrap; gap: 0.5rem 1.3rem; margin: 0; font: 0.85rem/1.4 var(--font-mono); }
 .links a::before { content: "> "; color: var(--muted); }
 
+.feature { scroll-margin-top: 4.5rem; }
+.feature + .feature { margin-top: 1.6rem; }
+
 /* ---------- log (journal) ---------- */
 .log { list-style: none; margin: 0; padding: 0; border-left: 1px solid var(--line-strong); max-width: 52rem; }
 .log li { position: relative; padding: 0 0 2rem 1.6rem; }
@@ -142,6 +145,12 @@ h1 em { font-style: normal; color: var(--cobalt-text); }
 .projects .name:hover { color: var(--cobalt-text); }
 .projects p { margin: 0.7rem 0 0; font-size: 0.97rem; }
 .projects .wide { grid-column: 1 / -1; }
+.sub { margin: 2.4rem 0 0.4rem; font-size: 1.2rem; }
+.earlier { list-style: none; margin: 0; padding: 0; max-width: 52rem; }
+.earlier li { padding: 1rem 0; border-bottom: 1px solid var(--line); }
+.earlier .name { font: 600 1.05rem/1.2 var(--font-display); color: #fff; border: 0; }
+.earlier .name:hover { color: var(--cobalt-text); }
+.earlier p { margin: 0.35rem 0 0; font-size: 0.97rem; }
 .more { margin: 1.2rem 0 0; font: 0.85rem var(--font-mono); }
 
 /* ---------- pledge, about, help, contact ---------- */
